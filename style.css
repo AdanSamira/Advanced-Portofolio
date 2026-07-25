@@ -1,0 +1,135 @@
+.name{
+    font-family:"Dancing Script", cursive;
+}
+
+#title{
+    background-color:#EEF2FF;
+    height: 700px;
+}
+
+.body{
+    font-weight: normal;
+    font-family:"Source Serif 4", serif;
+
+}
+
+.cloud{
+    height:50px;
+    width:100px;
+    background-color:#EEF2FF;
+}
+
+.mid{
+    position: relative;
+    right: 100px;
+    bottom: 100px;
+}
+
+.side{
+    position: relative;
+    left: 100px;
+    bottom: 100px;
+}
+
+.girl-coding{
+    height: 70px;
+    position: relative;
+    border-radius:50%;
+}
+
+.hill{
+    background-color:#EEF2FF;
+    width: 100%;
+    height: 300px;
+}
+
+#features{
+    margin: 100px;
+}
+.hello{
+    color:#8693be;
+    text-align:center;
+    
+}
+
+.profile-img{
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+}
+
+.img{
+    display:flex;
+    justify-content: center;
+    margin: 70px 0px 70px 0px;
+}
+
+.intro{
+    font-family:"Merriweather", serif;
+    text-align:center;
+}
+
+.skills{
+    text-align: center;
+    color:#8693be;
+}
+
+.skill-img{
+    margin: 10px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+p{
+    font-family:"Merriweather", serif;
+}
+
+.container{
+    margin-top: 30px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 3fr;
+    gap:10px;
+    
+}
+
+#touch{
+    margin-top: 100px;
+    margin-bottom: 150px;
+    text-align:center;
+}
+
+#touch> h2{
+    text-align: center;
+    color:#8693be;
+    font-size: 2rem;
+}
+
+#touch> h3{
+    text-align: center;
+    font-size: rem;
+    color:#145355;
+}
+
+#touch> p{
+    text-align :center;
+}
+
+.button{ 
+    color: white;
+    background: #11cdd4;;
+    border-radius: 8%;
+    padding:10px 20px 10px 20px;
+}
+
+#footer{
+    background-color:#11cdd4;
+}
+
+
+hr{
+    border: dotted #eaf6f6 6px;
+    border-bottom: none;
+    width: 4%;
+    margin: 100px auto;
+}
